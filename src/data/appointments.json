@@ -1,0 +1,80 @@
+[
+    {
+        "id": 1,
+        "userId": 1,
+        "doctorId": 1,
+        "doctorName": "Dr. Sarah Mitchell",
+        "specialty": "Cardiologist",
+        "avatar": "https://api.dicebear.com/7.x/personas/svg?seed=Sarah",
+        "date": "2026-02-22",
+        "time": "3:00 PM",
+        "status": "upcoming",
+        "type": "In-Person",
+        "notes": "Regular cardiac checkup"
+    },
+    {
+        "id": 2,
+        "userId": 1,
+        "doctorId": 5,
+        "doctorName": "Dr. Priya Sharma",
+        "specialty": "Pediatrician",
+        "avatar": "https://api.dicebear.com/7.x/personas/svg?seed=Priya",
+        "date": "2026-02-20",
+        "time": "4:00 PM",
+        "status": "upcoming",
+        "type": "Video Call",
+        "notes": "Follow-up consultation"
+    },
+    {
+        "id": 3,
+        "userId": 1,
+        "doctorId": 4,
+        "doctorName": "Dr. Michael Rivera",
+        "specialty": "Orthopedic",
+        "avatar": "https://api.dicebear.com/7.x/personas/svg?seed=Michael",
+        "date": "2026-02-15",
+        "time": "10:00 AM",
+        "status": "completed",
+        "type": "In-Person",
+        "notes": "Knee rehabilitation session"
+    },
+    {
+        "id": 4,
+        "userId": 1,
+        "doctorId": 2,
+        "doctorName": "Dr. James Anderson",
+        "specialty": "Dermatologist",
+        "avatar": "https://api.dicebear.com/7.x/personas/svg?seed=James",
+        "date": "2026-02-10",
+        "time": "11:00 AM",
+        "status": "completed",
+        "type": "In-Person",
+        "notes": "Skin allergy treatment"
+    },
+    {
+        "id": 5,
+        "userId": 1,
+        "doctorId": 3,
+        "doctorName": "Dr. Emily Chen",
+        "specialty": "Neurologist",
+        "avatar": "https://api.dicebear.com/7.x/personas/svg?seed=Emily",
+        "date": "2026-02-18",
+        "time": "2:00 PM",
+        "status": "cancelled",
+        "type": "Video Call",
+        "notes": "Migraine consultation — cancelled due to scheduling conflict"
+    },
+    {
+        "id": 6,
+        "userId": 1,
+        "doctorId": 7,
+        "doctorName": "Dr. Aisha Patel",
+        "specialty": "Dentist",
+        "avatar": "https://api.dicebear.com/7.x/personas/svg?seed=Aisha",
+        "date": "2026-02-25",
+        "time": "1:00 PM",
+        "status": "upcoming",
+        "type": "In-Person",
+        "notes": "Dental cleaning and checkup"
+    }
+]

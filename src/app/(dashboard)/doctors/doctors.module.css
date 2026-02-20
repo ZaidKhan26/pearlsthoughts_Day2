@@ -1,0 +1,409 @@
+.page {
+    padding: 24px 32px;
+    max-width: 1400px;
+}
+
+/* ─── Header ─── */
+.header {
+    margin-bottom: 24px;
+}
+
+.headerText h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.5px;
+    margin-bottom: 6px;
+}
+
+.accent {
+    color: var(--accent);
+}
+
+.headerText p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Search */
+.searchBar {
+    display: flex;
+    align-items: center;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 6px 6px 6px 18px;
+    margin-top: 20px;
+    box-shadow: var(--shadow-sm);
+    transition: all 0.25s var(--ease);
+}
+
+.searchBar:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.searchIcon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.searchInput {
+    flex: 1;
+    padding: 12px 14px;
+    border: none;
+    background: none;
+    font-size: 0.95rem;
+    color: var(--text);
+}
+
+.searchInput::placeholder {
+    color: var(--text-muted);
+}
+
+.searchBtn {
+    padding: 10px 24px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: white;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: var(--radius-md);
+    transition: all 0.2s var(--ease);
+}
+
+.searchBtn:hover {
+    box-shadow: var(--shadow-accent);
+    transform: translateY(-1px);
+}
+
+/* ─── Filters ─── */
+.filters {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+
+.filterIcon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.chips {
+    display: flex;
+    gap: 8px;
+}
+
+.chip {
+    padding: 7px 16px;
+    border-radius: var(--radius-full);
+    font-size: 0.82rem;
+    font-weight: 500;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+    transition: all 0.2s var(--ease);
+    white-space: nowrap;
+}
+
+.chip:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.chipActive {
+    background: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: white !important;
+}
+
+/* ─── Results ─── */
+.resultsInfo {
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* ─── Grid ─── */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* ─── Card ─── */
+.card {
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    transition: all 0.3s var(--ease);
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+    border-color: rgba(0, 191, 166, 0.2);
+}
+
+.cardTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.availBadge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.available {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+.available .dot {
+    background: var(--success);
+    animation: pulse 2s infinite;
+}
+
+.unavailable {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}
+
+.unavailable .dot {
+    background: var(--danger);
+}
+
+.feeBadge {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    background: var(--bg);
+    padding: 4px 10px;
+    border-radius: var(--radius-full);
+}
+
+/* Doctor Info */
+.doctorInfo {
+    text-align: center;
+}
+
+.avatarWrapper {
+    position: relative;
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 12px;
+}
+
+.avatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: var(--bg);
+    border: 3px solid var(--surface);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.avatarRing {
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    border: 2px solid var(--accent);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.card:hover .avatarRing {
+    opacity: 1;
+}
+
+.doctorName {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.specialty {
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 12px;
+    background: var(--bg);
+    border-radius: var(--radius-md);
+}
+
+.statsItem {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.starIcon {
+    color: #FBBF24;
+}
+
+.rating {
+    font-weight: 700;
+    color: var(--text);
+}
+
+.reviewCount {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.statsDivider {
+    width: 1px;
+    height: 16px;
+    background: var(--border);
+}
+
+/* Location */
+.location {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+/* Next Slot */
+.nextSlot {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.82rem;
+    color: var(--accent-dark);
+    background: rgba(0, 191, 166, 0.06);
+    padding: 8px 12px;
+    border-radius: var(--radius-sm);
+}
+
+.nextSlot strong {
+    color: var(--accent-dark);
+}
+
+/* Book Button */
+.bookBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 12px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: white;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: var(--radius-md);
+    transition: all 0.25s var(--ease);
+    margin-top: auto;
+}
+
+.bookBtn:hover:not(:disabled) {
+    box-shadow: var(--shadow-accent);
+    transform: translateY(-2px);
+}
+
+.bookBtnDisabled {
+    background: var(--bg-dark) !important;
+    color: var(--text-muted) !important;
+    cursor: not-allowed;
+}
+
+/* ─── Skeleton ─── */
+.skeleton {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    border: 1px solid var(--border-light);
+}
+
+.skeletonAvatar {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, var(--bg) 25%, var(--bg-dark) 50%, var(--bg) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    margin: 0 auto 16px;
+}
+
+.skeletonLine {
+    height: 14px;
+    border-radius: 7px;
+    background: linear-gradient(90deg, var(--bg) 25%, var(--bg-dark) 50%, var(--bg) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    margin-bottom: 12px;
+}
+
+.skeletonLineShort {
+    height: 14px;
+    width: 60%;
+    border-radius: 7px;
+    background: linear-gradient(90deg, var(--bg) 25%, var(--bg-dark) 50%, var(--bg) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    margin: 0 auto 12px;
+}
+
+/* ─── Empty ─── */
+.empty {
+    text-align: center;
+    padding: 64px 24px;
+    color: var(--text-muted);
+}
+
+.emptyIcon {
+    margin-bottom: 16px;
+    opacity: 0.3;
+}
+
+.empty h3 {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+    .page {
+        padding: 16px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

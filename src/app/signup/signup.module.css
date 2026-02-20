@@ -1,0 +1,379 @@
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ─── Success Screen ─── */
+.successScreen {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(165deg, #1B2A4A 0%, #0D1B2A 100%);
+}
+
+.successContent {
+    text-align: center;
+    color: white;
+}
+
+.successIcon {
+    color: var(--accent);
+    margin-bottom: 24px;
+    animation: float 3s ease-in-out infinite;
+}
+
+.successContent h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+.successContent p {
+    color: rgba(255, 255, 255, 0.6);
+    max-width: 320px;
+    margin: 0 auto 24px;
+}
+
+.successSpinner {
+    display: flex;
+    justify-content: center;
+}
+
+/* ─── Hero Panel ─── */
+.heroPanel {
+    flex: 1;
+    background: linear-gradient(165deg, #1B2A4A 0%, #0D1B2A 50%, #1a3a5c 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.heroOverlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 40% 30%, rgba(0, 191, 166, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 70%, rgba(99, 102, 241, 0.1) 0%, transparent 60%);
+}
+
+.heroContent {
+    position: relative;
+    z-index: 2;
+    max-width: 460px;
+}
+
+.heroLogo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--accent);
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 48px;
+}
+
+.heroText h2 {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: white;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.heroAccent {
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.heroText p {
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.55);
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    gap: 24px;
+}
+
+.stat {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.statIcon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    background: rgba(0, 191, 166, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.stat h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+}
+
+.stat p {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.4);
+    margin-bottom: 0 !important;
+}
+
+.blob1,
+.blob2 {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.25;
+}
+
+.blob1 {
+    width: 300px;
+    height: 300px;
+    background: var(--accent);
+    top: -80px;
+    right: -60px;
+    animation: float 8s ease-in-out infinite;
+}
+
+.blob2 {
+    width: 200px;
+    height: 200px;
+    background: #6366f1;
+    bottom: -60px;
+    left: -40px;
+    animation: float 10s ease-in-out infinite reverse;
+}
+
+/* ─── Form Panel ─── */
+.formPanel {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    background: var(--bg);
+    max-width: 580px;
+    overflow-y: auto;
+}
+
+.formContainer {
+    width: 100%;
+    max-width: 460px;
+}
+
+.formHeader {
+    margin-bottom: 28px;
+}
+
+.formHeader h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.formHeader p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.alert {
+    background: #FEF2F2;
+    border: 1px solid #FEE2E2;
+    color: #DC2626;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.row>* {
+    flex: 1;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.optional {
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 0 14px;
+    transition: all 0.25s var(--ease);
+}
+
+.inputWrapper:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.inputIcon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.input {
+    flex: 1;
+    padding: 12px 10px;
+    border: none;
+    background: none;
+    font-size: 0.9rem;
+    color: var(--text);
+    min-width: 0;
+}
+
+.input::placeholder {
+    color: var(--text-muted);
+}
+
+.eyeBtn {
+    background: none;
+    color: var(--text-muted);
+    padding: 4px;
+    transition: color 0.2s;
+}
+
+.eyeBtn:hover {
+    color: var(--text);
+}
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.terms input {
+    margin-top: 3px;
+    accent-color: var(--accent);
+}
+
+.terms a {
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+.submitBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    transition: all 0.3s var(--ease);
+    box-shadow: var(--shadow-accent);
+}
+
+.submitBtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(0, 191, 166, 0.35);
+}
+
+.submitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.loginPrompt {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.loginLink {
+    color: var(--accent);
+    font-weight: 600;
+}
+
+@media (max-width: 960px) {
+    .page {
+        flex-direction: column;
+    }
+
+    .heroPanel {
+        min-height: 300px;
+        padding: 32px;
+    }
+
+    .heroText h2 {
+        font-size: 2rem;
+    }
+
+    .stats {
+        display: none;
+    }
+
+    .formPanel {
+        max-width: 100%;
+        padding: 32px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .heroPanel {
+        min-height: 240px;
+    }
+}

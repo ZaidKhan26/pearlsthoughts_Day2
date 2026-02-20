@@ -1,0 +1,475 @@
+.page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ─── Hero Panel (Left) ─── */
+.heroPanel {
+    flex: 1;
+    background: linear-gradient(165deg, #1B2A4A 0%, #0D1B2A 50%, #1a3a5c 100%);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+}
+
+.heroOverlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 20%, rgba(0, 191, 166, 0.15) 0%, transparent 60%),
+        radial-gradient(ellipse at 70% 80%, rgba(255, 107, 107, 0.08) 0%, transparent 60%);
+}
+
+.heroContent {
+    position: relative;
+    z-index: 2;
+    max-width: 480px;
+}
+
+.heroLogo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--accent);
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 48px;
+    letter-spacing: -0.5px;
+}
+
+.heroText h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: white;
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+}
+
+.heroAccent {
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.heroText p {
+    font-size: 1.05rem;
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.7;
+    margin-bottom: 40px;
+}
+
+/* Features */
+.features {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 40px;
+}
+
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.featureIcon {
+    width: 42px;
+    height: 42px;
+    border-radius: var(--radius-md);
+    background: rgba(0, 191, 166, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    flex-shrink: 0;
+}
+
+.feature h4 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: white;
+}
+
+.feature p {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.45);
+    margin-bottom: 0 !important;
+}
+
+/* Testimonial */
+.testimonial {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.testimonial>p {
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.75);
+    font-style: italic;
+    line-height: 1.7;
+    margin-bottom: 16px !important;
+}
+
+.testimonialAuthor {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.testimonialAvatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent), #1B2A4A);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.testimonialAuthor strong {
+    display: block;
+    color: white;
+    font-size: 0.85rem;
+}
+
+.testimonialAuthor span {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.4);
+}
+
+/* Blobs */
+.blob1,
+.blob2,
+.blob3 {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px);
+    opacity: 0.3;
+}
+
+.blob1 {
+    width: 300px;
+    height: 300px;
+    background: var(--accent);
+    top: -80px;
+    right: -60px;
+    animation: float 8s ease-in-out infinite;
+}
+
+.blob2 {
+    width: 200px;
+    height: 200px;
+    background: var(--coral);
+    bottom: 10%;
+    left: -40px;
+    animation: float 10s ease-in-out infinite reverse;
+}
+
+.blob3 {
+    width: 150px;
+    height: 150px;
+    background: #6366f1;
+    bottom: -50px;
+    right: 30%;
+    animation: float 12s ease-in-out infinite;
+}
+
+/* ─── Form Panel (Right) ─── */
+.formPanel {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px;
+    background: var(--bg);
+    max-width: 560px;
+}
+
+.formContainer {
+    width: 100%;
+    max-width: 420px;
+}
+
+.formHeader {
+    margin-bottom: 32px;
+}
+
+.formHeader h1 {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.formHeader p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+/* Alert */
+.alert {
+    background: #FEF2F2;
+    border: 1px solid #FEE2E2;
+    color: #DC2626;
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Form */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.inputWrapper {
+    display: flex;
+    align-items: center;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 0 14px;
+    transition: all 0.25s var(--ease);
+}
+
+.inputWrapper:focus-within {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-glow);
+}
+
+.inputIcon {
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.input {
+    flex: 1;
+    padding: 13px 12px;
+    border: none;
+    background: none;
+    font-size: 0.9rem;
+    color: var(--text);
+}
+
+.input::placeholder {
+    color: var(--text-muted);
+}
+
+.eyeBtn {
+    background: none;
+    color: var(--text-muted);
+    padding: 4px;
+    transition: color 0.2s;
+}
+
+.eyeBtn:hover {
+    color: var(--text);
+}
+
+/* Options */
+.options {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--accent);
+}
+
+.forgotLink {
+    font-size: 0.85rem;
+    color: var(--accent);
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.forgotLink:hover {
+    color: var(--accent-dark);
+}
+
+/* Submit */
+.submitBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    transition: all 0.3s var(--ease);
+    box-shadow: var(--shadow-accent);
+}
+
+.submitBtn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(0, 191, 166, 0.35);
+}
+
+.submitBtn:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.submitBtn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 24px 0;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+}
+
+/* Social Buttons */
+.socialBtns {
+    display: flex;
+    gap: 12px;
+}
+
+.socialBtn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px;
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text);
+    transition: all 0.2s var(--ease);
+}
+
+.socialBtn:hover {
+    border-color: var(--text-muted);
+    background: var(--bg);
+}
+
+/* Signup prompt */
+.signupPrompt {
+    text-align: center;
+    margin-top: 24px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.signupLink {
+    color: var(--accent);
+    font-weight: 600;
+    transition: color 0.2s;
+}
+
+.signupLink:hover {
+    color: var(--accent-dark);
+}
+
+/* Demo hint */
+.demoHint {
+    margin-top: 16px;
+    text-align: center;
+    padding: 10px;
+    background: rgba(0, 191, 166, 0.06);
+    border: 1px dashed rgba(0, 191, 166, 0.3);
+    border-radius: var(--radius-md);
+}
+
+.demoHint p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 960px) {
+    .page {
+        flex-direction: column;
+    }
+
+    .heroPanel {
+        min-height: 360px;
+        padding: 32px;
+    }
+
+    .heroText h2 {
+        font-size: 2rem;
+    }
+
+    .features {
+        display: none;
+    }
+
+    .formPanel {
+        max-width: 100%;
+        padding: 32px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .heroPanel {
+        min-height: 280px;
+        padding: 24px;
+    }
+
+    .testimonial {
+        display: none;
+    }
+
+    .formPanel {
+        padding: 24px 16px;
+    }
+}

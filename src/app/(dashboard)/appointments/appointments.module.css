@@ -1,0 +1,383 @@
+.page {
+    padding: 24px 32px;
+    max-width: 1100px;
+}
+
+/* ─── Header ─── */
+.header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+
+.header h2 {
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--primary);
+    letter-spacing: -0.5px;
+    margin-bottom: 6px;
+}
+
+.header p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.upcomingBadge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(0, 191, 166, 0.1);
+    color: var(--accent-dark);
+    padding: 8px 14px;
+    border-radius: var(--radius-full);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* ─── Tabs ─── */
+.tabs {
+    display: flex;
+    gap: 4px;
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 4px;
+    margin-bottom: 24px;
+    width: fit-content;
+}
+
+.tab {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 20px;
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    background: none;
+    transition: all 0.2s var(--ease);
+}
+
+.tab:hover {
+    color: var(--text);
+    background: var(--bg);
+}
+
+.tabActive {
+    background: var(--accent) !important;
+    color: white !important;
+    box-shadow: var(--shadow-accent);
+}
+
+.tabCount {
+    font-size: 0.7rem;
+    background: rgba(0, 0, 0, 0.1);
+    padding: 1px 6px;
+    border-radius: var(--radius-full);
+}
+
+.tabActive .tabCount {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ─── List ─── */
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ─── Card ─── */
+.card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background: var(--surface);
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-lg);
+    padding: 20px 24px;
+    transition: all 0.25s var(--ease);
+    box-shadow: var(--shadow-card);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: rgba(0, 191, 166, 0.15);
+}
+
+.cardLeft {
+    display: flex;
+    gap: 16px;
+    flex: 1;
+}
+
+.avatarSection {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.avatar {
+    width: 54px;
+    height: 54px;
+    border-radius: var(--radius-md);
+    background: var(--bg);
+}
+
+.typeBadge {
+    position: absolute;
+    bottom: -4px;
+    right: -4px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 2px solid var(--bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+}
+
+.info {
+    flex: 1;
+}
+
+.doctorName {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 2px;
+}
+
+.specialty {
+    font-size: 0.82rem;
+    color: var(--accent);
+    font-weight: 500;
+}
+
+.meta {
+    display: flex;
+    gap: 16px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.metaItem {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.notes {
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    margin-top: 8px;
+    padding: 8px 12px;
+    background: var(--bg);
+    border-radius: var(--radius-sm);
+    border-left: 3px solid var(--accent);
+}
+
+/* Right */
+.cardRight {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+/* Status */
+.statusBadge {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: var(--radius-full);
+}
+
+.upcoming {
+    background: rgba(0, 191, 166, 0.1);
+    color: var(--accent-dark);
+}
+
+.completed {
+    background: rgba(16, 185, 129, 0.1);
+    color: var(--success);
+}
+
+.cancelled {
+    background: rgba(239, 68, 68, 0.08);
+    color: var(--danger);
+}
+
+/* Actions */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.rescheduleBtn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 14px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--accent);
+    background: rgba(0, 191, 166, 0.08);
+    border-radius: var(--radius-sm);
+    transition: all 0.2s var(--ease);
+}
+
+.rescheduleBtn:hover {
+    background: rgba(0, 191, 166, 0.15);
+}
+
+.cancelBtn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 14px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--danger);
+    background: rgba(239, 68, 68, 0.06);
+    border-radius: var(--radius-sm);
+    transition: all 0.2s var(--ease);
+}
+
+.cancelBtn:hover {
+    background: rgba(239, 68, 68, 0.12);
+}
+
+/* ─── Skeleton ─── */
+.skeleton {
+    background: var(--surface);
+    border-radius: var(--radius-lg);
+    padding: 20px 24px;
+    border: 1px solid var(--border-light);
+}
+
+.skeletonRow {
+    display: flex;
+    gap: 16px;
+}
+
+.skeletonCircle {
+    width: 54px;
+    height: 54px;
+    border-radius: var(--radius-md);
+    background: linear-gradient(90deg, var(--bg) 25%, var(--bg-dark) 50%, var(--bg) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    flex-shrink: 0;
+}
+
+.skeletonLines {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding-top: 6px;
+}
+
+.skeletonLine {
+    height: 14px;
+    border-radius: 7px;
+    background: linear-gradient(90deg, var(--bg) 25%, var(--bg-dark) 50%, var(--bg) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    width: 70%;
+}
+
+.skeletonLineShort {
+    height: 14px;
+    border-radius: 7px;
+    background: linear-gradient(90deg, var(--bg) 25%, var(--bg-dark) 50%, var(--bg) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    width: 45%;
+}
+
+/* ─── Empty ─── */
+.empty {
+    text-align: center;
+    padding: 64px 24px;
+}
+
+.emptyIcon {
+    color: var(--text-muted);
+    opacity: 0.25;
+    margin-bottom: 16px;
+}
+
+.empty h3 {
+    font-size: 1.2rem;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.empty p {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin-bottom: 24px;
+}
+
+.emptyBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark));
+    color: white;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    transition: all 0.2s var(--ease);
+}
+
+.emptyBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-accent);
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 768px) {
+    .page {
+        padding: 16px;
+    }
+
+    .card {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .cardRight {
+        flex-direction: row;
+        align-items: center;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .tabs {
+        overflow-x: auto;
+        width: 100%;
+    }
+
+    .meta {
+        flex-direction: column;
+        gap: 6px;
+    }
+}

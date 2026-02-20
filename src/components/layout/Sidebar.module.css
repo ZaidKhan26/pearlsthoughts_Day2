@@ -1,0 +1,173 @@
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background: var(--primary);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 12px;
+    transition: width 0.3s var(--ease);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.collapsed {
+    width: 72px;
+}
+
+/* ─── Logo ─── */
+.logoSection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8px;
+    margin-bottom: 32px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logoIcon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    flex-shrink: 0;
+}
+
+.logoText {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: white;
+    letter-spacing: -0.5px;
+}
+
+.collapseBtn {
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: var(--radius-sm);
+    width: 28px;
+    height: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.5);
+    transition: all 0.2s var(--ease);
+    flex-shrink: 0;
+}
+
+.collapseBtn:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+.rotated {
+    transform: rotate(180deg);
+}
+
+.collapsed .collapseBtn {
+    display: none;
+}
+
+/* ─── Navigation ─── */
+.nav {
+    flex: 1;
+}
+
+.navList {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.navItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-radius: var(--radius-md);
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.2s var(--ease);
+    position: relative;
+    white-space: nowrap;
+    width: 100%;
+    background: none;
+    text-align: left;
+}
+
+.navItem:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.active {
+    background: rgba(0, 191, 166, 0.15) !important;
+    color: var(--accent-light) !important;
+}
+
+.activeIndicator {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 3px;
+    height: 20px;
+    background: var(--accent);
+    border-radius: 0 4px 4px 0;
+}
+
+.badge {
+    margin-left: auto;
+    background: var(--coral);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    min-width: 20px;
+    text-align: center;
+}
+
+/* ─── Bottom ─── */
+.bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding-top: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.logoutBtn:hover {
+    background: rgba(239, 68, 68, 0.15) !important;
+    color: var(--coral-light) !important;
+}
+
+/* ─── Collapsed state ─── */
+.collapsed .logoSection {
+    justify-content: center;
+}
+
+.collapsed .navItem {
+    justify-content: center;
+    padding: 12px;
+}
+
+.collapsed .navItem span {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        display: none;
+    }
+}
